@@ -1,0 +1,15 @@
+{
+ "nama": "Tebal Kuning",
+ "tata": "rata",
+ "kata": 4,
+ "per_baris": 2,
+ "y": 0.66,
+ "animasi": "pop",
+ "font_tekan": "Anton-Regular",
+ "ukuran_tekan": 128,
+ "sorot": "warna",
+ "warna_sorot": "#FFE600",
+ "tepi": 9,
+ "besar": true,
+ "bayangan": 0.5
+}

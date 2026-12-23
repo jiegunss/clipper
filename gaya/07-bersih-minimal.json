@@ -1,0 +1,13 @@
+{
+ "nama": "Bersih Minimal",
+ "tata": "rata",
+ "kata": 6,
+ "per_baris": 4,
+ "y": 0.7,
+ "animasi": "pudar",
+ "font_tekan": "Montserrat-Medium",
+ "ukuran_tekan": 58,
+ "sorot": "tidak",
+ "bayangan": 0.8,
+ "gelap": 0.2
+}

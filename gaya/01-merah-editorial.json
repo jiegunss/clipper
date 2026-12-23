@@ -1,0 +1,17 @@
+{
+ "nama": "Merah Editorial",
+ "dari": "Referensi.mp4",
+ "tata": "campuran",
+ "kata": 6,
+ "y": 0.6,
+ "muncul": "per_kata",
+ "animasi": "naik",
+ "font_biasa": "Montserrat-Medium",
+ "ukuran_biasa": 56,
+ "font_tekan": "Montserrat-ExtraBold",
+ "ukuran_tekan": 92,
+ "sorot": "kotak",
+ "warna_sorot": "#C8102E",
+ "gelap": 0.35,
+ "bayangan": 0.75
+}

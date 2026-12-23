@@ -1,0 +1,14 @@
+{
+ "nama": "Satu Kata",
+ "tata": "rata",
+ "kata": 1,
+ "per_baris": 1,
+ "y": 0.64,
+ "animasi": "pop",
+ "font_tekan": "ArchivoBlack-Regular",
+ "ukuran_tekan": 134,
+ "sorot": "tidak",
+ "warna_tekan": "#FFFFFF",
+ "tepi": 8,
+ "bayangan": 0.6
+}

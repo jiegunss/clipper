@@ -1,0 +1,16 @@
+{
+ "nama": "Hijau Energi",
+ "tata": "rata",
+ "kata": 3,
+ "per_baris": 3,
+ "y": 0.67,
+ "muncul": "per_kata",
+ "animasi": "pop",
+ "font_tekan": "Montserrat-ExtraBold",
+ "ukuran_tekan": 100,
+ "sorot": "warna",
+ "warna_sorot": "#39E75F",
+ "tepi": 8,
+ "besar": true,
+ "bayangan": 0.5
+}

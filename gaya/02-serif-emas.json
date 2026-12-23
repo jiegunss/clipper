@@ -1,0 +1,16 @@
+{
+ "nama": "Serif Emas",
+ "tata": "campuran",
+ "kata": 5,
+ "y": 0.62,
+ "muncul": "per_kata",
+ "animasi": "pudar",
+ "font_biasa": "Montserrat-Medium",
+ "ukuran_biasa": 56,
+ "font_tekan": "Lora-BoldItalic",
+ "ukuran_tekan": 132,
+ "sorot": "warna",
+ "warna_sorot": "#FFC93C",
+ "gelap": 0.4,
+ "bayangan": 0.7
+}

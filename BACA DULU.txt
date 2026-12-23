@@ -1,0 +1,27 @@
+CLIPPER versi 1
+
+PERTAMA KALI
+1. Klik dua kali INSTAL.bat, tunggu sampai muncul "Selesai".
+2. Klik dua kali BUKA CLIPPER.bat.
+   Jendela hitam yang ikut terbuka jangan ditutup selama dipakai.
+Transkrip pertama mengunduh Whisper sekitar 1,6 GB. Setelah itu bisa tanpa internet.
+
+CARA PAKAI
+1. Pilih video panjang, lalu Buat klip. Clipper membuat transkrip dan langsung memilih klipnya.
+2. Mau tambahan? Klik Cari klip lagi, Tambah sendiri, atau Tempel daftar dari Claude.
+3. Pilih gaya. Tekan bintang pada kata yang mau ditekankan. Klik kata untuk membetulkan ejaan.
+   Kosongkan kata untuk menghapusnya dari caption.
+4. Ekspor. Hasilnya ada di folder "Hasil Aplikasi", di sebelah folder ini.
+
+MENAMBAH REFERENSI
+Klik Tambah referensi, lalu pilih videonya. Aplikasi mengambil contoh gambar dan warna sorotannya.
+Font dan susunan teks kamu cocokkan sendiri di panel Ubah gaya, lalu Simpan.
+Font lain: taruh file .ttf di folder "font", lalu buka ulang aplikasinya.
+
+SFX DAN ZOOM
+Diatur per klip di bagian Efek. Tekan bintang di sebuah kata supaya efeknya jatuh di situ.
+Mau suara sendiri? Taruh file mp3 di folder "sfx" dengan nama yang sama, misalnya pop.mp3.
+Nama yang dipakai: klik, pop, swish, whoosh, dentum, ding.
+
+RUANG DISK
+Folder "proyek" menyimpan potongan sementara dan bisa besar. Hapus proyek lama dari halaman awal.

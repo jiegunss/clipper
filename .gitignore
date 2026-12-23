@@ -1,0 +1,8 @@
+.venv/
+model-whisper/
+proyek/
+referensi/
+Hasil Aplikasi/
+__pycache__/
+*.pyc
+*.tmp

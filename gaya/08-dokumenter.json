@@ -1,0 +1,14 @@
+{
+ "nama": "Dokumenter",
+ "tata": "rata",
+ "kata": 8,
+ "per_baris": 4,
+ "y": 0.72,
+ "animasi": "pudar",
+ "font_tekan": "Poppins-Bold",
+ "ukuran_tekan": 52,
+ "sorot": "tidak",
+ "radius": 14,
+ "latar": true,
+ "bayangan": 0
+}
